@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sung_hoa_mai:item/blackpowder_cartridge"
+  }
+}

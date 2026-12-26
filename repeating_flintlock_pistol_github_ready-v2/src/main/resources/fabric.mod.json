@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "sung_hoa_mai",
+  "version": "${version}",
+  "name": "Súng Hoả Mai & Repeating Flintlock Pistol",
+  "description": "Cơ chế súng lục đá lửa liên thanh 6 viên (Lorenzoni) hỗ trợ bắn 1 tay & 2 tay (Dual-Wield), dùng chung đạn với Súng hoả mai.",
+  "authors": [
+    "SungHoaMai"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.sunghoamai.SungHoaMaiMod"
+    ],
+    "client": [
+      "com.sunghoamai.SungHoaMaiClient"
+    ]
+  },
+  "mixins": [
+    "sung_hoa_mai.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "geckolib": ">=4.4.0"
+  }
+}
